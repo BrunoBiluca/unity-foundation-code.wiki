@@ -1,0 +1,1 @@
+Nessa seção terá a descrição em baixo nível da API disponibilizada pelos componentes do pacote.
