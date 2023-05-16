@@ -1,0 +1,1 @@
+Descrição dos exemplos criados para utilizar as funções desenvolvidas nesse pacote.
