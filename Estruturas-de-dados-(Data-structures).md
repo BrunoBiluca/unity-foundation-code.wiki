@@ -1,0 +1,1 @@
+O pacote de estruturas de dados visa disponibilizar estruturas de dados com comportamentos variados de forma a aplicar ao problema a melhor estrutura possível.
