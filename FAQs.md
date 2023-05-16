@@ -1,0 +1,1 @@
+Seção destinada a resposta de perguntas frequentes sobre a utilização do pacote
