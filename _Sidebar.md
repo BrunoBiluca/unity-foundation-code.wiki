@@ -7,4 +7,5 @@
     - [Optional](https://github.com/BrunoBiluca/unity-foundation-code/wiki/Optional)
     - [ObjectPooling](https://github.com/BrunoBiluca/unity-foundation-code/wiki/ObjectPooling)
   - [UnityAdapter](https://github.com/BrunoBiluca/unity-foundation-code/wiki/UnityAdapter)
+- [Exemplos de utilização](https://github.com/BrunoBiluca/unity-foundation-code/wiki/Exemplos-de-utiliza%C3%A7%C3%A3o)
 - [FAQs](https://github.com/BrunoBiluca/unity-foundation-code/wiki/FAQs)
