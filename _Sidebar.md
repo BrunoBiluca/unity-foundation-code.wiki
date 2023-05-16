@@ -6,4 +6,5 @@
     - [DependencyContainer](https://github.com/BrunoBiluca/unity-foundation-code/wiki/DependencyContainer)
     - [Optional](https://github.com/BrunoBiluca/unity-foundation-code/wiki/Optional)
     - [ObjectPooling](https://github.com/BrunoBiluca/unity-foundation-code/wiki/ObjectPooling)
+  - [UnityAdapter](https://github.com/BrunoBiluca/unity-foundation-code/wiki/UnityAdapter)
 - [FAQs](https://github.com/BrunoBiluca/unity-foundation-code/wiki/FAQs)
