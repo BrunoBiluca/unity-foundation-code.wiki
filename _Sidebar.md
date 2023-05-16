@@ -5,4 +5,5 @@
     - [BinaryDecisionTree](https://github.com/BrunoBiluca/unity-foundation-code/wiki/BinaryDecisionTree)
     - [DependencyContainer](https://github.com/BrunoBiluca/unity-foundation-code/wiki/DependencyContainer)
     - [Optional](https://github.com/BrunoBiluca/unity-foundation-code/wiki/Optional)
+    - [ObjectPooling](https://github.com/BrunoBiluca/unity-foundation-code/wiki/ObjectPooling)
 - [FAQs](https://github.com/BrunoBiluca/unity-foundation-code/wiki/FAQs)
