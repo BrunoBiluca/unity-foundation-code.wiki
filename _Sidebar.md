@@ -4,4 +4,5 @@
   - [Estruturas de Dados](https://github.com/BrunoBiluca/unity-foundation-code/wiki/Estruturas-de-dados-(Data-structures))
     - [BinaryDecisionTree](https://github.com/BrunoBiluca/unity-foundation-code/wiki/BinaryDecisionTree)
     - [DependencyContainer](https://github.com/BrunoBiluca/unity-foundation-code/wiki/DependencyContainer)
+    - [Optional](https://github.com/BrunoBiluca/unity-foundation-code/wiki/Optional)
 - [FAQs](https://github.com/BrunoBiluca/unity-foundation-code/wiki/FAQs)
